@@ -2,19 +2,19 @@ import React, { useEffect, useRef } from 'react';
 
 const STATS = [
   {
-    icon: 'fas fa-brain',
-    number: '95.64%',
-    label: 'Best model accuracy (ResNet50, Pneumonia AI)',
+    icon: 'fas fa-briefcase',
+    number: 'Current',
+    label: 'Data Analyst Intern at LEVRA',
   },
   {
-    icon: 'fas fa-database',
-    number: '50K+',
-    label: 'Training samples processed (Amazon Reviews 2023)',
+    icon: 'fas fa-graduation-cap',
+    number: 'MSc',
+    label: 'Business & Data Analytics, completing 2026',
   },
   {
-    icon: 'fas fa-server',
-    number: '~$12/mo',
-    label: 'Full cloud infrastructure cost (DigitalOcean + Supabase + Vercel)',
+    icon: 'fas fa-calendar-check',
+    number: '13 Sep',
+    label: 'Available for full-time work from 13 September 2026',
   },
 ];
 
@@ -45,27 +45,25 @@ function About() {
       <div className="container">
         <p className="section-eyebrow fade-up">About Me</p>
         <h2 className="section-title fade-up fade-up-d1">
-          Engineer by training.<br />Builder by instinct.
+          Analytical thinking.<br />Practical delivery.
         </h2>
 
         <div className="about-grid">
           <div className="about-text fade-up fade-up-d2">
             <p>
-              I'm Sahil — a <strong>data analytics postgrad at Ravensbourne University London</strong>,
-              building AI systems that actually ship. My work spans production XGBoost recommenders
-              with SHAP explainability, deep learning models for clinical imaging, and full-stack
-              web platforms serving real users.
+              I&apos;m Sahil, a <strong>Data Analyst Intern at LEVRA</strong> and an MSc Business
+              &amp; Data Analytics candidate at Ravensbourne University London. I use Python,
+              SQL and clear visual communication to turn raw data into work that people can use.
             </p>
             <p>
-              Before London, I spent four years at <strong>P.P. Savani University in Gujarat</strong>,
-              where I graduated with a first-class B.Tech in Information Technology (CGPA 8.13/10)
-              and built mobile apps, IoT systems, and web platforms from the ground up.
+              My LEVRA internship has strengthened how I approach data quality, analysis and
+              stakeholder-ready outputs. I also build public projects to practise explainable
+              machine learning, APIs and full-stack development.
             </p>
             <p>
-              I'm drawn to the space where <strong>machine learning meets engineering rigour</strong>:
-              models that explain themselves, infrastructure that stays up, and code that someone
-              else can maintain. I'm open to roles in London across AI/ML engineering,
-              data analytics, and full-stack development.
+              Before moving to London, I completed a B.Tech in Information Technology at
+              <strong> P.P. Savani University</strong> with a CGPA of 8.13/10. That foundation in
+              programming, databases and computer systems supports the way I solve data problems today.
             </p>
           </div>
 

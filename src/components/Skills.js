@@ -2,40 +2,40 @@ import React, { useEffect, useRef } from 'react';
 
 const SKILL_GROUPS = [
   {
-    name: 'AI / ML',
+    name: 'Data Analysis',
+    icon: 'fas fa-chart-line',
+    skills: ['Python', 'SQL', 'Excel', 'Pandas', 'NumPy', 'SciPy', 'Data Cleaning',
+             'Exploratory Analysis', 'Matplotlib'],
+  },
+  {
+    name: 'Machine Learning',
     icon: 'fas fa-brain',
-    skills: ['XGBoost', 'TensorFlow', 'Keras', 'SHAP', 'Grad-CAM', 'Scikit-learn',
-             'Transfer Learning', 'LangChain', 'GPT-4o-mini', 'Pandas', 'NumPy'],
+    skills: ['Scikit-learn', 'XGBoost', 'SHAP', 'TensorFlow', 'Keras',
+             'Model Evaluation', 'Feature Engineering', 'Grad-CAM'],
   },
   {
-    name: 'Backend',
-    icon: 'fas fa-server',
-    skills: ['Python', 'FastAPI', 'Node.js', 'Express.js', 'Passport.js',
-             'Docker', 'JWT', 'REST APIs', 'Uvicorn'],
-  },
-  {
-    name: 'Frontend',
-    icon: 'fas fa-laptop-code',
-    skills: ['React.js', 'Vite', 'JavaScript', 'HTML5', 'CSS3',
-             'EJS', 'Bootstrap', 'Responsive Design'],
+    name: 'Applications & APIs',
+    icon: 'fas fa-code',
+    skills: ['FastAPI', 'React', 'JavaScript', 'Node.js', 'Express.js',
+             'REST APIs', 'HTML', 'CSS'],
   },
   {
     name: 'Databases',
     icon: 'fas fa-database',
-    skills: ['PostgreSQL', 'pgvector', 'MongoDB', 'Mongoose',
-             'MySQL', 'Firebase Realtime DB', 'Supabase', 'SQLAlchemy'],
+    skills: ['PostgreSQL', 'MongoDB', 'MySQL', 'Firebase', 'Supabase',
+             'Mongoose', 'SQLAlchemy'],
   },
   {
     name: 'Cloud & DevOps',
     icon: 'fas fa-cloud',
-    skills: ['DigitalOcean', 'Vercel', 'Render', 'Docker Compose',
-             'GitHub Actions', 'Cloudinary', 'NVIDIA CUDA'],
+    skills: ['Git', 'GitHub', 'Docker', 'Docker Compose', 'GitHub Actions',
+             'DigitalOcean', 'Vercel', 'Render'],
   },
   {
-    name: 'Languages & Tools',
-    icon: 'fas fa-code',
-    skills: ['Java', 'C', 'C++', 'Android SDK', 'XML', 'Excel',
-             'Git', 'GitHub', 'Kali Linux', 'Matplotlib'],
+    name: 'Programming Foundation',
+    icon: 'fas fa-laptop-code',
+    skills: ['Java', 'C', 'C++', 'Data Structures', 'Object-Oriented Programming',
+             'Operating Systems', 'Computer Networks'],
   },
 ];
 
@@ -67,7 +67,7 @@ function Skills() {
         <p className="section-eyebrow fade-up">What I Work With</p>
         <h2 className="section-title fade-up fade-up-d1">Technical Skills</h2>
         <p className="section-sub fade-up fade-up-d2">
-          From raw data to deployed infrastructure — the full stack.
+          The tools I can explain, use and demonstrate in my work.
         </p>
 
         <div className="skills-grid">

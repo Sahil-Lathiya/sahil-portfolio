@@ -42,8 +42,8 @@ function Contact() {
         <p className="section-eyebrow fade-up">Get in Touch</p>
         <h2 className="section-title fade-up fade-up-d1">Let's Talk</h2>
         <p className="section-sub fade-up fade-up-d2">
-          Open to London-based roles in AI/ML engineering, data analytics, and
-          full-stack development. I reply within 24 hours.
+          Open to London-based data roles where Python, SQL and clear communication
+          are useful. Available full-time from 13 September 2026.
         </p>
 
         <div className="contact-grid">
@@ -163,7 +163,7 @@ function Contact() {
                   <i className="fab fa-github" aria-hidden="true"></i>
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/sahil-lathiya-8b4b95202/"
+                  href="https://www.linkedin.com/in/sahil-lathiya-ai/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="contact-social"

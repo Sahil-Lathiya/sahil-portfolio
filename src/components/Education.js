@@ -2,18 +2,18 @@ import React, { useEffect, useRef } from 'react';
 
 const DEGREES = [
   {
-    period: '2024 – 2026',
+    period: '2025 – 2026',
     degree: 'MSc Business and Data Analytics',
     university: 'Ravensbourne University London',
     location: 'London, UK',
-    detail: 'Expected graduation 2026',
+    detail: 'Modules: Data Science Concepts, Big Data & Cloud Technologies, AI & Machine Learning, Research Methods, IT Governance & Project Management',
   },
   {
     period: '2020 – 2024',
     degree: 'B.Tech in Information Technology',
     university: 'P.P. Savani University',
     location: 'Gujarat, India',
-    detail: 'CGPA: 8.13 / 10',
+    detail: 'CGPA: 8.13 / 10 · Core study: DSA, DBMS, Operating Systems, OOP, Computer Networks, Software Engineering',
   },
 ];
 

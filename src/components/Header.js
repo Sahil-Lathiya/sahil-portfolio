@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 
 const NAV_LINKS = [
   { href: '#about',     label: 'About' },
+  { href: '#experience', label: 'Experience' },
   { href: '#skills',    label: 'Skills' },
   { href: '#projects',  label: 'Projects' },
   { href: '#education', label: 'Education' },
@@ -51,15 +52,9 @@ function Header({ darkMode, toggleDark, activeSection }) {
 
           {/* Actions */}
           <div className="nav-actions">
-            <a
-              href="/Sahil%20Lathiya%20-%20Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-cv"
-              download
-            >
-              <i className="fas fa-download" aria-hidden="true"></i>
-              Download CV
+            <a href="https://github.com/Sahil-Lathiya" target="_blank" rel="noopener noreferrer" className="btn-cv">
+              <i className="fab fa-github" aria-hidden="true"></i>
+              GitHub
             </a>
 
             <button
@@ -110,16 +105,9 @@ function Header({ darkMode, toggleDark, activeSection }) {
         ))}
 
         <div className="mobile-menu-footer">
-          <a
-            href="/Sahil%20Lathiya%20-%20Resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-primary"
-            download
-            onClick={closeMenu}
-          >
-            <i className="fas fa-download" aria-hidden="true"></i>
-            Download CV
+          <a href="https://github.com/Sahil-Lathiya" target="_blank" rel="noopener noreferrer" className="btn btn-primary" onClick={closeMenu}>
+            <i className="fab fa-github" aria-hidden="true"></i>
+            GitHub
           </a>
           <button className="theme-toggle" onClick={toggleDark} aria-label="Toggle theme">
             <i className={`fas ${darkMode ? 'fa-sun' : 'fa-moon'}`} aria-hidden="true"></i>
