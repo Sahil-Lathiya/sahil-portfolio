@@ -2,9 +2,9 @@ import React, { useEffect, useRef, useState } from 'react';
 
 /* ─── Typewriter config ─── */
 const PHRASES = [
-  'building XGBoost recommenders with SHAP explainability',
-  'training ResNet50 for pneumonia detection — 95.6% accuracy',
-  'deploying full-stack ML platforms on live cloud infrastructure',
+  'cleaning and analysing messy data with Python and SQL',
+  'building explainable ranking with XGBoost and SHAP',
+  'turning analysis into clear decisions and useful tools',
 ];
 const TYPING_SPEED  = 50;   // ms per character typed
 const DELETE_SPEED  = 24;   // ms per character deleted
@@ -128,17 +128,17 @@ function Hero({ darkMode }) {
         <div className="hero-content">
           <div className="hero-badge">
             <span className="hero-badge-dot" aria-hidden="true"></span>
-            Open to work &nbsp;·&nbsp; London, UK 🇬🇧
+            Data Analyst &nbsp;·&nbsp; Python, SQL &nbsp;·&nbsp; London
           </div>
 
           <h1 className="hero-title">
-            I build <span className="hero-title-accent">AI systems</span><br />
-            that work in the<br />real world.
+            I turn <span className="hero-title-accent">complex data</span><br />
+            into clear,<br />useful decisions.
           </h1>
 
           <p className="hero-desc">
-            MSc Data Analytics student at Ravensbourne University London.
-            I ship production ML —{' '}
+            LEVRA Data Analyst Intern and MSc Business &amp; Data Analytics candidate.
+            My work includes{' '}
             <span
               className="hero-typed"
               aria-live="polite"
@@ -154,15 +154,7 @@ function Hero({ darkMode }) {
               See My Projects
               <i className="fas fa-arrow-right" aria-hidden="true"></i>
             </a>
-            <a
-              href="/Sahil%20Lathiya%20-%20Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-ghost"
-              download
-            >
-              View CV
-            </a>
+            <a href="#contact" className="btn btn-ghost">Contact Me</a>
           </div>
 
           <div className="hero-socials">
@@ -176,7 +168,7 @@ function Hero({ darkMode }) {
               <i className="fab fa-github" aria-hidden="true"></i>
             </a>
             <a
-              href="https://www.linkedin.com/in/sahil-lathiya-8b4b95202/"
+              href="https://www.linkedin.com/in/sahil-lathiya-ai/"
               target="_blank"
               rel="noopener noreferrer"
               className="hero-social-link"
